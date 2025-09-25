@@ -1,0 +1,79 @@
+# ---- OS / Editors ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+coverage/
+*.egg-info/
+
+# ---- Node / JS ----
+node_modules/
+dist/
+build/
+.cache/
+.next/
+out/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn/cache/
+yarn-error.log
+package-lock.json.lock
+
+# ---- Java / JVM ----
+target/
+.gradle/
+.classpath
+.project
+.settings/
+*.iml
+
+# ---- Web / Bundlers ----
+.parcel-cache/
+.nuxt/
+.angular/
+.expo/
+.astro/
+
+# ---- Data / Artifacts (keep big stuff out) ----
+data/
+datasets/
+tmp/
+logs/
+*.log
+*.sqlite*
+*.db
+*.parquet
+*.csv
+*.tsv
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.mp4
+*.mov
+*.wav
+*.pt
+*.h5
+*.ckpt
+
+# Keep placeholders
+!data/.gitkeep
+!datasets/.gitkeep
+
+# ---- Misc ----
+coverage/
+reports/
