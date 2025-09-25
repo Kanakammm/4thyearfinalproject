@@ -1,11 +1,11 @@
-# ---- OS / Editors ----
+
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 *.code-workspace
 
-# ---- Python ----
+
 __pycache__/
 *.pyc
 *.pyo
@@ -19,7 +19,7 @@ venv/
 coverage/
 *.egg-info/
 
-# ---- Node / JS ----
+
 node_modules/
 dist/
 build/
@@ -33,7 +33,7 @@ out/
 yarn-error.log
 package-lock.json.lock
 
-# ---- Java / JVM ----
+
 target/
 .gradle/
 .classpath
@@ -41,14 +41,13 @@ target/
 .settings/
 *.iml
 
-# ---- Web / Bundlers ----
+
 .parcel-cache/
 .nuxt/
 .angular/
 .expo/
 .astro/
 
-# ---- Data / Artifacts (keep big stuff out) ----
 data/
 datasets/
 tmp/
@@ -70,10 +69,10 @@ logs/
 *.h5
 *.ckpt
 
-# Keep placeholders
+
 !data/.gitkeep
 !datasets/.gitkeep
 
-# ---- Misc ----
+
 coverage/
 reports/
